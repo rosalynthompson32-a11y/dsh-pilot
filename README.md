@@ -1,5 +1,7 @@
 # dsh-pilot — DeepSeek Harness 的任务队列调度器
 
+> ⚠️ **已并入 [dsh-suite](https://github.com/rosalynthompson32-a11y/dsh-suite)**（2026-08-27）：本仓库保留为归档，后续维护与文档（含新的 `run --watch` 看板联动）都在 dsh-suite。
+
 > 排队跑 headless 任务 · token 预算护栏 · 超时控制 · 完成后自动清场 · 汇总报告
 > 与 [dshtop](https://github.com/rosalynthompson32-a11y/dshtop)（监视）组成系列：dsh-pilot 负责调度。
 
