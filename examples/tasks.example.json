@@ -1,0 +1,26 @@
+{
+  "settings": {
+    "dshBin": null,
+    "patch": null,
+    "profile": "headless",
+    "stopWeb": false,
+    "stopWebPort": 3080,
+    "intervalMs": 2000
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "name": "写一份产品介绍",
+      "prompt": "在 D:\\大肥鱼工作室\\示例任务一 目录创建 产品介绍.md,内容是一段 200 字左右的产品介绍,产品自拟。完成后回复 DONE。",
+      "cwd": "D:\\大肥鱼工作室\\示例任务一",
+      "budget": { "tokens": 300000, "minutes": 30 }
+    },
+    {
+      "id": "t2",
+      "name": "整理一组数据",
+      "prompt": "在 D:\\大肥鱼工作室\\示例任务二 目录创建 数据整理.md,列出 1 到 20 中所有质数,并说明判定方法。完成后回复 DONE。",
+      "cwd": "D:\\大肥鱼工作室\\示例任务二",
+      "budget": { "tokens": 300000, "minutes": 30 }
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "name": "dsh-pilot",
+  "version": "0.1.0",
+  "description": "dsh 任务队列调度器:排队跑 headless 任务、token 预算护栏、超时/完成后自动清场、汇总报告",
+  "type": "module",
+  "bin": {
+    "dsh-pilot": "./bin/dsh-pilot.js"
+  },
+  "engines": {
+    "node": ">=22.19"
+  },
+  "keywords": [
+    "deepseek",
+    "harness",
+    "dsh",
+    "task-queue",
+    "token-budget",
+    "orchestration"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/rosalynthompson32-a11y/dsh-pilot"
+  }
+}
